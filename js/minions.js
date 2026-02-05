@@ -73,6 +73,13 @@ let selectValues = {
           "Av. Ejército N° 1009, Sub Lote 1, Distrito de Cayma, Arequipa",
         idLocation: 1193,
       },
+      "CENTRO AREQUIPa": {
+        nameSedeMap: "CENTRO AREQUIPa,Arequipa",
+        lat:-16.39879201874292, 
+        lng: -71.53218005683487,
+        address: "CAL.SAN JOSE NRO. 308 AREQUIPA - AREQUIPA - AREQUIPA",
+        idLocation: 2050,
+      },
     },
   },
   Cajamarca: {
@@ -183,6 +190,13 @@ let selectValues = {
         address:
           "Av. César Vallejo Oeste N° 1345, Urb. Real Plaza Trujillo, Trujillo",
         idLocation: 1197,
+      },
+      "PIZARRO TRUJILLO": {
+        nameSedeMap: "PIZARRO TRUJILLO, LA LIBERTAD",
+        lat:-8.110216153767865, 
+        lng: -79.02572258627873,
+        address: "JR. PIZARRO NRO. 650 LOTE. 313 (650-654-664) LA LIBERTAD - TRUJILLO - TRUJILLO",
+        idLocation: 2386,
       },
     },
   },
@@ -667,6 +681,34 @@ let selectValues = {
         address: "Av. Carlos Villarán 500",
         idLocation: 750,
       },
+      "GRAU BARRANCO": {
+        nameSedeMap: "GRAU BARRANCO,Lima",
+        lat: -12.140754577306412, 
+        lng: -77.02188154563514,
+        address: "AV. ALMIRANTE GRAU NRO. 1006 LIMA - LIMA - BARRANCO",
+        idLocation: 1621,
+      },
+      "REAL PLAZA PRIMAVERA": {
+        nameSedeMap: "REAL PLAZA PRIMAVERA,Lima",
+        lat: -12.11034462294100, 
+        lng: -77.00066661135352,
+        address: "AV. ANGAMOS ESTE MZA. 1 LOTE. B-1 C.H. TORRES DE LIMATAMBO (C.C. REAL PLAZA LOCAL LSC-02) LIMA - LIMA - SAN BORJA",
+        idLocation: 2047,
+      },
+      "PLAZA DEL SOL HUACHO": {
+        nameSedeMap: "PLAZA DEL SOL HUACHO,LIMA",
+        lat: -11.10888008369937, 
+        lng: -77.61389421927525,
+        address: "CAL.COLON NRO. 601 INT. 211  LIMA - HUAURA - HUACHO",
+        idLocation: 2565,
+      },
+      "METRO COLONIAL": {
+        nameSedeMap: "METRO COLONIAL,LIMA",
+        lat: -12.04924735146878, 
+        lng: -77.07950391072474,
+        address: "AV. COLONIAL NRO. 3002 (METRO COLONIAL) LIMA - LIMA - LIMA",
+        idLocation: 2642,
+      }
     },
   },
   Piura: {
